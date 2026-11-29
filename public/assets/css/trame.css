@@ -16,7 +16,11 @@ html {
 }
 .vg-page-wrapper {
   max-width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
+.vg-page-wrapper > main { flex: 1 0 auto; }
 
 body,
 html {
